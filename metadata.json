@@ -1,0 +1,6 @@
+{
+  "name": "Mandelbulb 3D Studio",
+  "description": "Real-time GPU-accelerated 3D fractal generator (Mandelbulb, Mandelbox, Menger Sponge, Julia 4D) with automatic NVIDIA high-performance WebGPU & WebGL2 acceleration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
